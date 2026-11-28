@@ -1,0 +1,12 @@
+#Root
+.vscode
+#src
+src/.qtcreator
+src/build
+#Backend
+
+#Frontend
+src/frontend/
+#App
+
+#Tests
